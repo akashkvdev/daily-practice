@@ -1,0 +1,176 @@
+/* =====================
+   BASE
+===================== */
+body {
+    background-color: #F4F6FB;
+    color: #1F2937;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+    background-color: #4F46E5 !important;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+/* =====================
+   CARDS
+===================== */
+.card {
+    border-radius: 14px;
+    border: 1px solid #E5E7EB;
+    background-color: #FFFFFF;
+}
+
+.card ul li {
+    margin-bottom: 6px;
+}
+
+/* =====================
+   PRACTICE AREA
+===================== */
+#practiceArea {
+    padding-top: 2rem;
+}
+
+#timer {
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+    color: #4F46E5;
+}
+
+#score {
+    margin-bottom: 1.25rem;
+    color: #374151;
+}
+
+/* =====================
+   QUESTION
+===================== */
+#question {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* =====================
+   INPUT
+===================== */
+input.form-control {
+    border-radius: 12px;
+    border: 1px solid #D1D5DB;
+    padding: 0.75rem 1rem;
+}
+
+input.form-control:focus {
+    border-color: #4F46E5;
+    box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.25);
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn-dark {
+    background-color: #4F46E5;
+    border-color: #4F46E5;
+    border-radius: 10px;
+}
+
+.btn-dark:hover {
+    background-color: #4338CA;
+    border-color: #4338CA;
+}
+
+.btn-outline-danger {
+    border-radius: 10px;
+}
+
+/* =====================a
+   INSTRUCTIONS
+===================== */
+.card-header.bg-info {
+    background-color: #E0E7FF !important;
+    color: #1F2937;
+    font-weight: 500;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+/* =====================
+   TOAST
+===================== */
+.toast-wrapper {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1055;
+}
+
+.toast {
+    border-radius: 12px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+    padding: 0.75rem;
+    background-color: #FFFFFF;
+    border-top: 1px solid #E5E7EB;
+    color: #6B7280;
+}
+
+/* =====================
+   MOBILE
+===================== */
+@media (max-width: 576px) {
+    .toast-wrapper {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: calc(100% - 2rem);
+    }
+
+    .toast {
+        width: 100%;
+    }
+
+    #practiceArea {
+        padding-top: 2.5rem;
+    }
+}
+
+
+.answer-input {
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.instruction-card {
+    border-radius: 14px;
+    position: sticky;
+    top: 80px;
+}
+
+#question {
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 2rem;
+    color: #111827;
+}
+
+@media (max-width: 768px) {
+    .instruction-card {
+        position: static;
+        margin-top: 1rem;
+    }
+
+    #question {
+        font-size: 1.6rem;
+    }
+}
